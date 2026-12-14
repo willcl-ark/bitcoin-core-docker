@@ -85,6 +85,7 @@ RUN apk --no-cache add \
   su-exec
 
 ENV BITCOIN_DATA=/home/bitcoin/.bitcoin
+ENV HOME=/home/bitcoin
 ENV BITCOIN_VERSION=31.3
 ENV BITCOIN_PREFIX=/opt/bitcoin-${BITCOIN_VERSION}
 ENV PATH=/opt/bin:$PATH
