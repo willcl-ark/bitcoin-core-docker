@@ -117,6 +117,24 @@ If you'd like to use the pre-built images, you can also customize the UID/GID on
 
 This will recursively change the ownership of the `bitcoin` home directory and `$BITCOIN_DATA` to UID/GID `10000:10000`.
 
+You can also run the container directly as a non-root user (skipping `chmod`/`chown` and privilege dropping), which is useful with `docker run --user` or rootless Podman. Ensure the bind-mounted host directory already exists and is writable by that user (for example, `mkdir -p ${PWD}/data`):
+
+```sh
+❯ docker run --user $(id -u):$(id -g) -v ${PWD}/data:/home/bitcoin/.bitcoin -it --rm bitcoin/bitcoin \
+  -printtoconsole \
+  -regtest=1
+```
+
+Under rootless Podman, passing `-e UID=1000 -e GID=1000` in the default user namespace remaps those IDs into your `/etc/subuid` range on the host. To have files in a bind-mounted data directory owned by your host user, use `--userns=keep-id` instead:
+
+```sh
+❯ podman run --userns=keep-id -v ${PWD}/data:/home/bitcoin/.bitcoin -it --rm bitcoin/bitcoin \
+  -printtoconsole \
+  -regtest=1
+```
+
+When running as a non-root user, use `docker exec <container> bitcoin-cli ...` directly (without `--user bitcoin`) for cookie-based local authentication so `bitcoin-cli` runs as the same UID as `bitcoind`.
+
 ### Using RPC to interact with the daemon
 
 There are two communications methods to interact with a running Bitcoin Core daemon.

@@ -60,6 +60,7 @@ RUN apk --no-cache add \
     su-exec
 
 ENV BITCOIN_DATA=/home/bitcoin/.bitcoin
+ENV HOME=/home/bitcoin
 ENV PATH=/opt/bin:$PATH
 
 COPY --from=build /opt/bitcoin /opt
