@@ -35,6 +35,11 @@
 - `30.5`, `30` ([30.5/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/30.5/Dockerfile)) [**multi-platform**]
 - `30.5-alpine`, `30-alpine` ([30.5/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/30.5/alpine/Dockerfile))
 
+### Release Candidates
+
+- `32.2rc1` ([32.2rc1/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/Dockerfile)) [**multi-platform**]
+- `32.2rc1-alpine` ([32.2rc1/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/alpine/Dockerfile))
+
 ### Picking the right tag
 
 > [!IMPORTANT]
