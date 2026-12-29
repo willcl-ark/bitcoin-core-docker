@@ -26,19 +26,17 @@
 
 ## Tags
 
+- `32.2rc1` ([32.2rc1/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/Dockerfile)) [**multi-platform**]
+- `32.2rc1-alpine` ([32.2rc1/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/alpine/Dockerfile))
+
 - `32.1`, `32`, `latest` ([32.1/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.1/Dockerfile)) [**multi-platform**]
 - `32.1-alpine`, `32-alpine`, `alpine` ([32.1/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.1/alpine/Dockerfile))
 
-- `31.3`, `31` ([31.3/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/31.3/Dockerfile)) [**multi-platform**]
-- `31.3-alpine`, `31-alpine` ([31.3/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/31.3/alpine/Dockerfile))
+- `31.4`, `31` ([31.4/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/31.4/Dockerfile)) [**multi-platform**]
+- `31.4-alpine`, `31-alpine` ([31.4/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/31.4/alpine/Dockerfile))
 
 - `30.5`, `30` ([30.5/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/30.5/Dockerfile)) [**multi-platform**]
 - `30.5-alpine`, `30-alpine` ([30.5/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/30.5/alpine/Dockerfile))
-
-### Release Candidates
-
-- `32.2rc1` ([32.2rc1/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/Dockerfile)) [**multi-platform**]
-- `32.2rc1-alpine` ([32.2rc1/alpine/Dockerfile](https://github.com/willcl-ark/bitcoin-core-docker/blob/master/32.2rc1/alpine/Dockerfile))
 
 ### Picking the right tag
 
